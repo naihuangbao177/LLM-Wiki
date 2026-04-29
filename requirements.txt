@@ -1,0 +1,22 @@
+# requirements.txt
+# LLM-Wiki 依赖列表
+
+# 核心依赖
+openai>=1.0.0           # LLM API调用
+
+# 文档解析
+pypdf>=4.0.0            # PDF解析（备选）
+pdfplumber>=0.10.0     # PDF解析（支持表格）
+python-docx>=1.0.0     # Word文档解析（可选）
+
+# Markdown处理
+markdown>=3.5.0        # Markdown解析
+
+# 导出功能
+weasyprint>=60.0       # HTML/PDF导出
+
+# 模板引擎（可选）
+jinja2>=3.1.0          # 模板渲染
+
+# 工具库
+pyyaml>=6.0.0          # YAML解析
